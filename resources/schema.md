@@ -16,7 +16,8 @@ Purpose
 GALLERY CATEGORIES (from existing content)
 - Gnomes
 - Animals (chicken)
-- Objects & Other (candle)
+- Planets (sun, Earth)
+- Objects & Other (candle, beehive)
 
 CONTENT
 - Each gallery item: image + title + optional short caption
