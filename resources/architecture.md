@@ -162,5 +162,5 @@ GitHub push to main
   └─► deploy.yml → gh-pages branch updated via actions/deploy-pages
 ```
 
-- Live URL: `https://hoeyartlove.com`
+- Live URL: `https://hoey-art.com`
 - Branch strategy: `main` is the single development branch; `gh-pages` is auto-managed by Actions only.
