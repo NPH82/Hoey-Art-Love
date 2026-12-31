@@ -34,7 +34,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: https://hoeyartlove.com
+      url: https://hoey-art.com
 
     steps:
       - name: Checkout

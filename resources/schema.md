@@ -33,7 +33,7 @@ TYPE
 - Static web page (HTML5, CSS3, Vanilla JS)
 - No backend or build framework required
 - Deployed to GitHub Pages via GitHub Actions (main branch → gh-pages)
-- Custom domain: hoeyartlove.com (CNAME record → <username>.github.io)
+- Custom domain: hoey-art.com (CNAME record → <username>.github.io)
 
 TEST
 - Unit testing with Jest + jsdom
